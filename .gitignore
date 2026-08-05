@@ -1,0 +1,7 @@
+.cache/
+results/*
+!results/.gitkeep
+__pycache__/
+*.py[cod]
+!burstmamba/model_base.cpython-312.pyc
+.venv/

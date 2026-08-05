@@ -1,0 +1,8 @@
+numpy==2.4.4
+pyarrow==24.0.0
+scikit-learn==1.8.0
+tqdm==4.67.3
+packaging>=24.0
+ninja>=1.11
+causal-conv1d==1.6.2.post1
+mamba-ssm==2.3.2.post1
